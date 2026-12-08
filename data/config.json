@@ -1,0 +1,29 @@
+{
+  "party": {
+    "name_en": "Rashtriya JanNirman Party",
+    "name_hi": "राष्ट्रीय जननिर्माण पार्टी",
+    "short_name": "RJN",
+    "handle": "RJN4India",
+    "tagline_en": "Together with All • Respect for All • Building the Nation",
+    "tagline_hi": "सबका साथ • सबका सम्मान • राष्ट्र का निर्माण",
+    "website": "https://www.rjn4india.org",
+    "logo": "assets/images/logo/rjn-logo.jpg"
+  },
+  "colors": {
+    "primary_navy": "#0B1F45",
+    "saffron": "#FF9933",
+    "green": "#138808",
+    "blue": "#0057B8",
+    "yellow": "#FFC928",
+    "white": "#FFFFFF"
+  },
+  "languages": {
+    "primary": "en",
+    "supported": ["en", "hi"]
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/rjn4india",
+    "instagram": "https://www.instagram.com/rjn4india/",
+    "youtube": "https://www.youtube.com/@RJN4India"
+  }
+}
